@@ -219,7 +219,7 @@ with st.sidebar:
 # =============================
 # HEADER
 # =============================
-st.title("🎬 Movie Recommender")
+st.title("popcorn-eazy 🍿🎬")
 st.markdown(
     "<div class='small-muted'>Type keyword → dropdown suggestions + matching results → open → details + recommendations</div>",
     unsafe_allow_html=True,
@@ -293,7 +293,7 @@ elif st.session_state.view == "details":
     # Top bar
     a, b = st.columns([3, 1])
     with a:
-        st.markdown("### 📄 Movie Details")
+        st.markdown("### Movie Details")
     with b:
         if st.button("← Back to Home"):
             goto_home()
@@ -336,7 +336,7 @@ elif st.session_state.view == "details":
         st.image(data["backdrop_url"], width="stretch")
 
     st.divider()
-    st.markdown("### ✅ Recommendations")
+    st.markdown("### ✅Movie Recommendations")
 
     # Recommendations (TF-IDF + Genre) via your bundle endpoint
     title = (data.get("title") or "").strip()
